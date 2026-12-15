@@ -1,63 +1,73 @@
-# React Unicons - Monochrome Style
+# React Unicons Monochrome
 
-1,100+ Pixel-perfect vector icons as React Components. These icons are designed by [IconScout](https://iconscout.com).
+<a href="https://www.npmjs.com/package/@iconscout/react-unicons-monochrome"><img src="https://img.shields.io/npm/v/@iconscout/react-unicons-monochrome?style=flat-square&color=1a66f0" alt="npm version"></a>
+<a href="https://www.npmjs.com/package/@iconscout/react-unicons-monochrome"><img src="https://img.shields.io/npm/dm/@iconscout/react-unicons-monochrome?style=flat-square" alt="npm downloads per month"></a>
 
-## Getting Started
-You can easily install [react-unicons](https://iconscout.com/unicons) using npm.
+290+ [Unicons](https://iconscout.com/unicons/monochrome-icons) Monochrome icons as React components, designed by [IconScout](https://iconscout.com/unicons). Each icon is a separate file, so you can import only the ones you use.
+
+> Starting a new project? [`@iconscout/unicons`](https://github.com/Iconscout/unicons#react) has a React `UniIcon` component that covers every Unicons style, with TypeScript types. This package keeps working for existing apps.
+
+Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/monochrome-icons).
+
+## Install
+
 ```bash
-npm install --save @iconscout/react-unicons-monochrome
-```
-Or using `yarn`
-```bash
+npm install @iconscout/react-unicons-monochrome
+# or
 yarn add @iconscout/react-unicons-monochrome
+# or
+pnpm add @iconscout/react-unicons-monochrome
 ```
 
 ## Usage
-### Use individual icons
-```js
-import React from 'react';
+
+Import one icon by its file name, which keeps your bundle small:
+
+```jsx
 import UimReact from '@iconscout/react-unicons-monochrome/icons/uim-react'
 
-const App = () => {
-  return <UimReact size="140" color="#61DAFB" />
-};
-
-export default App;
-````
-
-You can customize icons as below:
-```html
-<Unicons.UimReact size="140" color="#61DAFB" />
+export const App = () => <UimReact size="32px" />
 ```
 
-### Usage as full Package
-```js
-import React from 'react';
-import * as Unicons from '@iconscout/react-unicons-monochrome';
+Or import by name from the package:
 
-const App = () => {
-  return <Unicons.UimReact />
-};
+```jsx
+import { UimReact } from '@iconscout/react-unicons-monochrome'
+```
 
-export default App;
-````
+File names are the icon names with a `uim-` prefix (`uim-react.js`), and component names are the same in PascalCase (`UimReact`).
 
-## PRO Icons
-If you've subscribed to Unicons PRO, you can [request](mailto:support@iconscout.com?subject=Unicons) your own NPM Token to get an access to all the PRO icons as NPM Package.
+### Props
 
-### More ways
-- [Vector SVGs](https://iconscout.com/unicons)
+| Prop | Default | |
+|---|---|---|
+| `size` | `'1em'` | Width and height, as a CSS length or a number of pixels |
 
-## Contributing
-We will be happy to have community support for Unicons. Feel free to fork and create pull requests. We have given a small roadmap above so that you can help us build these features.
+The icon fills with `currentColor`, so set its colour with CSS `color` on the icon or a parent. Other props, such as `className`, `style` or `aria-label`, are passed to the `<svg>`. Each icon imports a small CSS file, so your bundler needs to handle CSS imports (Create React App, Vite and Next.js do).
 
-### Request icons
-Can't find the icon you are looking for? No worries, we will design it for you. And we'll be happy to design them in upcoming weeks.
+## PRO icons
 
-[Request Icon](mailto:support@iconscout.com)
+If you subscribe to Unicons PRO, [email us](mailto:support@iconscout.com?subject=Unicons%20PRO%20npm%20token) for an npm token that gives you every PRO icon as a package.
+
+## Other Unicons packages
+
+| Package | For |
+|---|---|
+| [`@iconscout/unicons`](https://github.com/Iconscout/unicons) | Every style: web font, SVG modules, React and Vue 3 `UniIcon`, TypeScript types |
+| [`@iconscout/react-unicons`](https://github.com/Iconscout/react-unicons) | React, Line |
+| [`@iconscout/react-unicons-solid`](https://github.com/Iconscout/react-unicons-solid) | React, Solid |
+| [`@iconscout/react-unicons-thinline`](https://github.com/Iconscout/react-unicons-thinline) | React, Thin Line |
+| [`@iconscout/vue-unicons`](https://github.com/Iconscout/vue-unicons) | Vue 2, Line |
+| [`@iconscout/vue-unicons-solid`](https://github.com/Iconscout/vue-unicons-solid) | Vue 2, Solid |
+| [`@iconscout/vue-unicons-thinline`](https://github.com/Iconscout/vue-unicons-thinline) | Vue 2, Thin Line |
+| [`@iconscout/react-native-unicons`](https://github.com/Iconscout/react-native-unicons) | React Native, Line |
+
+There is also the [Unicons Figma plugin](https://www.figma.com/community/plugin/1334018023334266887), and the [IconScout MCP server](https://iconscout.com/mcp) for AI assistants.
+
+## Request an icon
+
+Missing an icon? [Open an issue in the Unicons repo](https://github.com/Iconscout/unicons/issues/new?title=Icon%20request%3A%20) with its name and what it should show.
 
 ## License
-Unicons are Open Source icons and licensed under [IconScout Digital License](https://iconscout.com/licenses#iconscout). You're free to use these icons in your personal and commercial project. We would love to see the attribution in your app's **about** screen, but it's not mandatory.
-```html
-React Unicons Monochrome by <a href="https://iconscout.com/">IconScout</a>
-```
+
+Unicons are free for personal and commercial use under the [IconScout Simple License](LICENSE). Attribution is appreciated but not required.
