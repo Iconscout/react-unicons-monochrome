@@ -39,7 +39,7 @@
   "devDependencies": {
     "@babel/preset-env": "^7.10.2",
     "@babel/preset-react": "^7.10.1",
-    "@iconscout/unicons": "^4.0.8",
+    "@iconscout/unicons": "^4.3.0",
     "@svgr/core": "^5.4.0",
     "babel-loader": "^9.2.1",
     "css-loader": "^7.1.2",
