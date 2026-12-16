@@ -8,9 +8,7 @@ function UimInstagram(props) {
     height: props.size || '1em',
     fill: "currentColor",
     className: `ui-svg-inline ${props.className || ''}`
-  }), /*#__PURE__*/React.createElement("g", {
-    "data-name": "Brand Logos"
-  }, /*#__PURE__*/React.createElement("path", {
+  }), /*#__PURE__*/React.createElement("path", {
     opacity: 1,
     d: "M12.00039,6.86511A5.13489,5.13489,0,1,0,17.13528,12,5.13479,5.13479,0,0,0,12.00039,6.86511Zm0,8.46846A3.3336,3.3336,0,1,1,15.334,12,3.33317,3.33317,0,0,1,12.00039,15.33357Z"
   }), /*#__PURE__*/React.createElement("path", {
@@ -19,6 +17,6 @@ function UimInstagram(props) {
   }), /*#__PURE__*/React.createElement("path", {
     opacity: 1,
     d: "M17.339,5.462h-.00044a1.19979,1.19979,0,1,0,.00044,0Z"
-  })));
+  }));
 }
 export default UimInstagram;

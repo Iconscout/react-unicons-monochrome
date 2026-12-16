@@ -1,6 +1,6 @@
 import * as React from "react";
 import "../utils/style.css";
-function UimCalender(props) {
+function UimCalendar(props) {
   return /*#__PURE__*/React.createElement("svg", Object.assign({}, props, {
     xmlns: "http://www.w3.org/2000/svg",
     enableBackground: "new 0 0 24 24",
@@ -17,4 +17,4 @@ function UimCalender(props) {
     d: "M19 4h-1v3a1 1 0 0 1-2 0V4H8v3a1 1 0 0 1-2 0V4H5a3 3 0 0 0-3 3v3h20V7a3 3 0 0 0-3-3z"
   }));
 }
-export default UimCalender;
+export default UimCalendar;
