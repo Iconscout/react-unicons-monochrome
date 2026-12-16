@@ -8,9 +8,7 @@ function UimSlack(props) {
     height: props.size || '1em',
     fill: "currentColor",
     className: `ui-svg-inline ${props.className || ''}`
-  }), /*#__PURE__*/React.createElement("g", {
-    "data-name": "Brand Logos"
-  }, /*#__PURE__*/React.createElement("path", {
+  }), /*#__PURE__*/React.createElement("path", {
     opacity: 1,
     d: "M9.33823,2A1.99959,1.99959,0,0,0,9.339,5.99918h1.99633V4.00041A1.99944,1.99944,0,0,0,9.33823,2h0m0,5.33333H4.01631a2,2,0,0,0-.00082,4H9.33823a2,2,0,0,0,0-4Z"
   }), /*#__PURE__*/React.createElement("path", {
@@ -22,6 +20,6 @@ function UimSlack(props) {
   }), /*#__PURE__*/React.createElement("path", {
     opacity: 0.5,
     d: "M2.02,14.66626a1.99633,1.99633,0,1,0,3.99266,0V12.66667H4.01631A1.99806,1.99806,0,0,0,2.02,14.66626Zm5.32273,0v5.33333a1.99593,1.99593,0,1,0,3.99185.00082V14.66789a1.99593,1.99593,0,1,0-3.99185-.00163h0"
-  })));
+  }));
 }
 export default UimSlack;
