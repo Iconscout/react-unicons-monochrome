@@ -1,6 +1,6 @@
 {
   "name": "@iconscout/react-unicons-monochrome",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "290+ Unicons Monochrome icons by IconScout as React components",
   "main": "./lib/cjs/index.js",
   "module": "./index.js",
@@ -43,7 +43,7 @@
   "devDependencies": {
     "@babel/preset-env": "^7.10.2",
     "@babel/preset-react": "^7.10.1",
-    "@iconscout/unicons": "^4.3.0",
+    "@iconscout/unicons": "^4.3.1",
     "@svgr/core": "^5.4.0",
     "babel-loader": "^9.2.1",
     "css-loader": "^7.1.2",
